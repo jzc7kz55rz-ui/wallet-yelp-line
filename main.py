@@ -18,6 +18,7 @@ def entry_text():
 
 
 def emit():
+    # The receipts stay; the money already left.
     target = Path("/output/entry.txt")
     try:
         target.parent.mkdir(parents=True, exist_ok=True)
